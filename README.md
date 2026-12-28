@@ -1,5 +1,5 @@
 # 💫 About Me:
-## Hi, I'm Akshat 👋<br><br>I'm a Computer Science and Engineering student and an R&D Intern at Keysight, <br>with an interest in security, networking and Java backend development.<br><br>- 🔐 **MCP security:** hands-on work across all OWASP MCP Top 10 attack categories, <br>  from proof of concept to network-level analysis<br>- 💻 **Currently building:** Orbyte, a web-based code editor using React and Spring Boot<br>- 📄 **Also built / building:** DocOrganizer (OCR and AI document classification) <br>  and N5 Study Hub (a JLPT N5 study platform)<br>- 🛠️ **Tech:** Java, Spring Boot, Docker, databases, React
+## Hi, I'm Akshat 👋<br><br>I'm a Computer Science and Engineering student and an R&D Intern at Keysight, <br>with an interest in security, networking and Java backend development.<br><br>- 🔐 **MCP security:** hands-on work across all OWASP MCP Top 10 attack categories, <br>  from proof of concept to network-level analysis<br>- 💻 **Currently building:** Orbyte, a web-based code editor using React and Spring Boot<br>- 📄 **Also built / building:** Chat App<br>  and an Ecommerce App<br>- 🛠️ **Tech:** Java, Spring Boot, Docker, databases, React
 
 
 ## 🌐 Socials:
